@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Start Guide - Expenses & Payments Manager</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 800px;
+            background: white;
+            border-radius: 1rem;
+            padding: 3rem;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #667eea;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+        
+        .launch-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 0.5rem;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 2rem 0;
+            transition: transform 0.2s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .launch-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+        
+        .info-box {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0.5rem;
+        }
+        
+        .info-box h3 {
+            margin-bottom: 0.5rem;
+            color: #667eea;
+        }
+        
+        .credentials {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0.5rem;
+        }
+        
+        .credentials h3 {
+            margin-bottom: 1rem;
+            color: #856404;
+        }
+        
+        .credential-item {
+            display: flex;
+            gap: 1rem;
+            margin: 0.5rem 0;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .credential-label {
+            font-weight: 600;
+            min-width: 100px;
+        }
+        
+        .features {
+            list-style: none;
+            margin: 1rem 0;
+        }
+        
+        .features li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .features li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+        }
+        
+        .tech-stack {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin: 1rem 0;
+        }
+        
+        .tech-badge {
+            background: #667eea;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .footer {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #eee;
+            text-align: center;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Expenses & Payments Manager</h1>
+        <p class="subtitle">A complete business management system built with pure Vanilla JavaScript</p>
+        
+        <a href="index.html" class="launch-btn">Launch Application →</a>
+        
+        <div class="credentials">
+            <h3>🔐 Login Credentials</h3>
+            <div class="credential-item">
+                <span class="credential-label">Email:</span>
+                <span>admin@example.com</span>
+            </div>
+            <div class="credential-item">
+                <span class="credential-label">Password:</span>
+                <span>admin123</span>
+            </div>
+        </div>
+        
+        <div class="info-box">
+            <h3>✨ Features</h3>
+            <ul class="features">
+                <li>Complete Dashboard with Real-time Statistics</li>
+                <li>Expenses Management with Categories & Status Tracking</li>
+                <li>Payments Processing & Transaction History</li>
+                <li>Bank Accounts Management with Multi-currency Support</li>
+                <li>User Management with Role-based Access</li>
+                <li>Fully Responsive Design (Desktop, Tablet, Mobile)</li>
+                <li>Complete CRUD Operations for All Modules</li>
+                <li>LocalStorage Data Persistence</li>
+            </ul>
+        </div>
+        
+        <div class="info-box">
+            <h3>🛠️ Technology Stack</h3>
+            <div class="tech-stack">
+                <span class="tech-badge">Vanilla JavaScript ES6+</span>
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">LocalStorage API</span>
+                <span class="tech-badge">No Frameworks</span>
+                <span class="tech-badge">No Libraries</span>
+            </div>
+        </div>
+        
+        <div class="info-box">
+            <h3>📋 What You Can Do</h3>
+            <ul class="features">
+                <li><strong>Dashboard:</strong> View summary statistics and recent activity</li>
+                <li><strong>Expenses:</strong> Add, edit, delete, and categorize company expenses</li>
+                <li><strong>Payments:</strong> Manage payments with multiple methods and statuses</li>
+                <li><strong>Accounts:</strong> Track bank accounts and balances</li>
+                <li><strong>Users:</strong> Manage team members with roles and departments</li>
+            </ul>
+        </div>
+        
+        <div class="info-box">
+            <h3>💡 Quick Tips</h3>
+            <ul class="features">
+                <li>All data is stored in your browser's LocalStorage</li>
+                <li>The app comes pre-loaded with sample data for testing</li>
+                <li>To reset: Clear browser data or use DevTools → localStorage.clear()</li>
+                <li>Try creating, editing, and deleting records in each module</li>
+                <li>Check the responsive design by resizing your browser</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <p>Built with ❤️ using Pure Vanilla JavaScript</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem;">No frameworks • No build tools • No dependencies</p>
+        </div>
+    </div>
+</body>
+</html>
